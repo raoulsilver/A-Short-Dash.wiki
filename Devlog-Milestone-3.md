@@ -6,4 +6,4 @@ In our in person meeting we were mainly working on the slideshow presentation, b
 I think what went well this week was mainly in the 3d area, I think the terrain itself now looks pretty good and it’s a lot more full and lively than it would be if we had split it up into multiple different areas. The character models also fit in pretty well to the artstyle, so I’m pretty happy with the overall style the game is going to end up looking like, once we can go over everything and polish it a lot more.
 I think it was also a smart move to just have two levels since those will also end up feeling more full due to the limited number of actual quests and collectibles in the game
 
-Overall I think we still underestimated how much work we needed to do and weren't able to accomplish everything we should have by now
+Overall I think we still underestimated how much work we needed to do and weren't able to accomplish everything we should have by now.
